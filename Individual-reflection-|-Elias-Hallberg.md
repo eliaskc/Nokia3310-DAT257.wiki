@@ -5,7 +5,7 @@
 While I do understand most of how to work in processes do I want to learn more about how to do it in a more realistic situation and specifically about agile development and scrum. I will learn about that by working in the group and following the lectures.
  
 ## How can I help someone else, or the entire team, to learn something new?
-I have helped by sharing what experience I have with the tools we have talked about using. I also want help with code I have better knowledge of and teach how I solve problems that I find when working when we begin the coding.
+I have not helped a lot at this point in time as we just started. I do want help with tools and coding I have experience of and teach how I solve problems that I find when working when we begin the coding.
 	
  
 ## What is my contribution towards the team’s use of Scrum?
