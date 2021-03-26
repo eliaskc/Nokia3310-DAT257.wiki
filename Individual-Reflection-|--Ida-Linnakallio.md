@@ -1,14 +1,14 @@
-### Week 1:
+## Week 1:
 
 
-#### What do I want to learn or understand better?
+### What do I want to learn or understand better?
 I am excited to learn more about scrum and cooperate with students from a different program. 
 
-#### How can I help someone else, or the entire team, to learn something new?
+### How can I help someone else, or the entire team, to learn something new?
 It is hard to tell at this stage since we haven't specified a project yet, however I believe we all will learn from each other in different ways. I will be active in meetings and contribute with what I can in order to help and possibly learn the others.
 
-#### What is my contribution towards the team’s use of Scrum?
+### What is my contribution towards the team’s use of Scrum?
 I do not know yet.
 
-#### What is my contribution towards the team’s deliveries?
+### What is my contribution towards the team’s deliveries?
 Discussed with the group and contributed in creating our Social Contract.
