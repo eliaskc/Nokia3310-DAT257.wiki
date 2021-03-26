@@ -11,4 +11,4 @@ It is hard to tell at this stage since we haven't specified a project yet, howev
 I do not know yet.
 
 #### What is my contribution towards the team’s deliveries?
-I do now know yet.
+Discussed with the group and contributed in creating our Social Contract.
