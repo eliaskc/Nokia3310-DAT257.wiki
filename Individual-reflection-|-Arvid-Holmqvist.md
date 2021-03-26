@@ -12,9 +12,9 @@ Feedback designed to reduce the gap: Meetings and discussions between all team m
 
 What is: I want to share the knowledge I have with others to make the project easier for everyone. My knowledge right now is mostly in the technical parts but I want to be able to help out with non technical parts of the project as well.
 
-Should be: NA
+Should be: Being able to help my team out with technical and non technical parts of the project.
 
-Feedback designed to reduce the gap: NA
+Feedback designed to reduce the gap: Work more on my non technical skills.
 
 ## What is my contribution towards the team’s use of Scrum?
 
