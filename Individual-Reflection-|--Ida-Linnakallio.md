@@ -2,7 +2,7 @@
 
 
 ### What do I want to learn or understand better?
-I am excited to learn more about scrum and cooperate with students from a different program. 
+I am excited to learn more about Scrum and cooperate with students from a different program. 
 
 ### How can I help someone else, or the entire team, to learn something new?
 It is hard to tell at this stage since we haven't specified a project yet, however I believe we all will learn from each other in different ways. I will be active and contribute with what I can in order to help and possibly learn the others.
