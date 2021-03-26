@@ -4,7 +4,7 @@
 I want to learn about the SCRUM workflow and how the different roles are applied and also deepen my knowledge, especially practical, in agile development. I'm looking forward to working in teams and especially together with the people from IT, I think our different skills will complete each other and contribute to a fun and interesting project.
 
 ### How can I help someone else, or the entire team, to learn something new?
-I will try my best to be active and contribute the best way I can. Being active and taking part of course material and in lectures. 
+I will try my best to be active and contribute the best way I can. Being active and taking part in the course material and lectures. 
 
 ### What is my contribution towards the team’s use of Scrum?
 It's hard to say right now. 
