@@ -7,7 +7,7 @@ I want to learn about the SCRUM workflow and how the different roles are applied
 I will try my best to be active and contribute in the best way I can towards my team and also during lectures.
 
 ### What is my contribution towards the team’s use of Scrum?
-This I do not really know yet.
+It's hard to say right now. 
 
 ### What is my contribution towards the team’s deliveries?
 This week I've been active in collaborating together with my team creating the social contract and talking about potential projects.
