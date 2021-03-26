@@ -1,7 +1,7 @@
 Week 1:
 
 
-####what do I want to learn or understand better?
+#### What do I want to learn or understand better?
 I am excited to learn more about scrum and cooperate with students from another program than I. 
 
 **how can I help someone else, or the entire team, to learn something new?**
