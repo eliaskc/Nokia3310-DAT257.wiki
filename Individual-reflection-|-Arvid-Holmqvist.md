@@ -31,3 +31,7 @@ What is: I helped create the the social contract and the KPIs
 Should be: A finished social contract and KPI:s
 
 Feedback designed to reduce the gap: Nothing this week.
+
+# Week 2:
+
+## TBD
