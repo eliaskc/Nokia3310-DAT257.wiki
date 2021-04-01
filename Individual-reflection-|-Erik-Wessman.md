@@ -7,7 +7,7 @@ I want to understand the Scrum process better, and I am excited to start working
 Javascript and React.
  
 ## How can I help someone else, or the entire team, to learn something new?
-Hopefully I can share some of my general knowledge of Java and program architecture.
+Hopefully I can share some of my general knowledge of Java, software architecture and Git.
  
 ## What is my contribution towards the team’s use of Scrum?
 Haven't started using Scrum.
