@@ -27,4 +27,4 @@ I can be active in the meetings and give my input on stuff regarding the project
 This question is still hard to answer since we haven't really started with that yet. 
 
 ### What is my contribution towards the team’s deliveries?
-I have been active in the meetings and in communicating my thoughts on what project to start with etc. Bringing in my perspective and sharing my ideas regarding the project. I've also helped whit creating the business model canvas, the description and mockups.
+I have been active in the meetings and in communicating my thoughts on what project to start with etc. Bringing in my perspective and sharing my ideas regarding the project. I've also helped with creating the business model canvas, the description and mockups.
