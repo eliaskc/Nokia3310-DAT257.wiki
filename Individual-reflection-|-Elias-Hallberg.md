@@ -22,13 +22,13 @@ I helped design the social contract together with the group by discussing with t
 I learned a bit about scrum and how to use user stories during the lectures but still want to learn more about scrum and the process of working with coding in a group. I will be active in the meetings and supervision.
  
 ## How can I help someone else, or the entire team, to learn something new?
-	
+
  
 ## What is my contribution towards the team’s use of Scrum?
 The team has not begun using scrum yet so I have done nothing as of yet and will work the same way as I wrote last week.
  
 ## What is my contribution towards the team’s deliveries?
-I helped with the teams deliveries by giving feedback about the project scope and bussness model canvas and helping with the visual representation. I will help with the coming deliveries by making sure
+I helped with the teams deliveries by giving feedback about the project scope and business model canvas and helping with the visual representation.
 
 ... the current situation or "what is" (A),
 ... what you want the situation to be or "what might or should be" (B), and
