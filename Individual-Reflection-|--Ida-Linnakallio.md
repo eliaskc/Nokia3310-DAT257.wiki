@@ -23,7 +23,7 @@ I got some more insight in how Scrum works in practice when we had an exercise i
 Now we have decided what project to go for and here I believe we all will learn new things through working on this project, sharing what knowledges we gather throughout the process and assist with help whenever someone needs it. I feel like all of our team members wants to learn new things. A good collaboration and participation within the team will contribute to a good learning environment. When it comes to what concrete knowledge I can contribute with from before I believe my knowledge and experience regarding databases might be valuable if we decide to include that in the development of our product. 
 
 ### What is my contribution towards the team’s use of Scrum?
-So far I have learned a lot from the students from IT since they have some experience from it and are catching up with their knowledge regarding Scrum. I have also read about it on my own so I can be ready and contribute more when we start working on our project. 
+So far I have learned a lot from the IT-students since they have some experience from it and am mainly catching up with their knowledge regarding Scrum. I have also read about it on my own so I can be ready and contribute more when we start working on our project. 
 
 ### What is my contribution towards the team’s deliveries?
 This week it feels like I have contributed with my experience in creating a business model for our business model canvas. We all have also come with ideas for the project and decided through discussion which project we will go for. Here I contributed like all the others by being active in discussion and forwarding my opinions in order to choose the project best suited for this course and our team.
