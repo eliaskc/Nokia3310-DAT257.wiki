@@ -27,3 +27,19 @@ So far I have learned a lot from the IT-students since they have some experience
 
 ### What is my contribution towards the team’s deliveries?
 This week it feels like I have contributed with my experience in creating a business model for our business model canvas. We all have also come with ideas for the project and decided through discussion which project we will go for. Here I contributed like all the others by being active in discussion and forwarding my opinions in order to choose the project best suited for this course and our team.
+
+## Week 4:
+
+
+### What do I want to learn or understand better?
+I am now learning the tools we are going to use, I have started to learn more about REACT and how to work with it. The IT-students have been very helpful and introduced all the tools for us I-students. We have been practicing to commit on our own branched and also to merge with existing branches. I will continue to practice on this to be even better. I will also continue to go through react tutorials so I will be prepared for our first real coding sprint begins so that I can contribute to the outcome.
+
+### How can I help someone else, or the entire team, to learn something new?
+We I-students are helping each other to understand all the new tools and frameworks we are working with, here both me and the others help each other with what we understand so far so that we all can get better. As we proceed our project, I believe other opportunities to help to learn will arise.
+
+### What is my contribution towards the team’s use of Scrum?
+
+I am active in meetings and together with the others we make sure to keep the meetings efficient and focused on what we are supposed to do. I am also contributing by forwarding my opinions and suggestions during planning and reflection sessions so that we can have valuable discussions that results in improvements of our project.  
+
+### What is my contribution towards the team’s deliveries?
+I have contributed by making my own button in our hello-world demonstration and also together with the others changed the logo to Hamncaféts logo as well as the name on the site so we can show our stakeholder that it can look almost like an iOS/android app even if it is a web application. I have also documented some of our discussions in our team reflection. We all have been active in meetings and discussions which also is important for our project to proceed in the pace we want.
