@@ -29,3 +29,19 @@ We haven’t quite gotten started with Scrum yet.
 
 ### What is my contribution towards the team’s deliveries?
 We have done all of this week’s work together except for coming up with initial project ideas, which was done individually. So I guess contributing with ideas and creating the business model canvas, description and mockups just like all other team members.
+
+
+
+## Week 4:
+
+### What do I want to learn or understand better?
+I have learnt more about JavaScript and am also learning more about how to use REACT by taking a crash course and creating a “task tracker” by following instructions. I want to learn more on how to code “freely” instead of simply copying instructions and I will do this by practicing by myself when I’m done with the crash course. I also want to learn how to use Java Spring Boot, which is the framework we’ve decided to use for our backend and I will learn this by watching tutorials.
+
+### How can I help someone else, or the entire team, to learn something new?
+I can help the other team members from I, who just like me lack experience in working with REACT, to learn more about how to use the library by learning together.
+
+### What is my contribution towards the team’s use of Scrum?
+I participate actively in our meetings, just like the other team members, and try to contribute to keeping the meetings productive.
+
+### What is my contribution towards the team’s deliveries?
+This week was primarily about setting up the code environment and creating a simple React app to show our external stakeholder and since I'm not familiar with React yet, I didn’t contribute very much to the code except for adding a button. I had a meeting with the external stakeholder where we discussed the desired functions and prioritized them in a document according to his expectations. 
