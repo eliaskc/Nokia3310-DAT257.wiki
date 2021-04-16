@@ -27,3 +27,17 @@ We still haven't really begun the scrum lifecycle, so nothing to say here yet.
 
 ### What is my contribution towards the team’s deliveries?
 Essentially the same as the others as we worked together this week deciding idea and creating a mockup as well as a business model canvas.
+
+## Week 4:
+
+### What do I want to learn or understand better?
+More about React and how to connect it to a backend, particularly a Java backend. Will do this both by looking up some tutorials that explain it, but more importantly by trying it myself (or with the team) in the project.
+
+### How can I help someone else, or the entire team, to learn something new?
+As one of the few with experience with web development I think I will be able to help with issues regarding React and CSS. 
+
+### What is my contribution towards the team’s use of Scrum?
+We decided that I should be the team's scrum master which means I will be taking some more overarching responsibility for the project. 
+
+### What is my contribution towards the team’s deliveries?
+This week we delivered a first React app where we have a few simple buttons with arbitrary functionality to show we can create a React app. I helped guide the members new to git and React to get started with using branches, pushing & pulling etc. 
