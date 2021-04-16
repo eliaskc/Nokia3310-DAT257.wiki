@@ -65,3 +65,5 @@ What is: I helped out my team in choosing what project we are going to work with
 What should be: Everyone should have a decent idea on how we are going to proceed with the developing phase of the project.
 
 Feedback designed to reduce the gap: Have another meeting after we have had some contact with the contact person.
+
+# Week 4:
