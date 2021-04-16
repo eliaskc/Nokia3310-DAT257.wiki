@@ -32,7 +32,7 @@ This week it feels like I have contributed with my experience in creating a busi
 
 
 ### What do I want to learn or understand better?
-I am now learning the tools we are going to use, I have started to learn more about REACT and how to work with it. The IT-students have been very helpful and introduced all the tools for us I-students. We have been practicing to commit on our own branched and also to merge with existing branches. I will continue to practice on this to be even better. I will also continue to go through react tutorials so I will be prepared for our first real coding sprint begins so that I can contribute to the outcome.
+I am now learning the tools we are going to use, I have started to learn more about REACT and how to work with it. The IT-students have been very helpful and introduced all the tools for us I-students. We have been practicing to commit on our own branches and also to merge with existing branches. I will continue to practice on this to be even better. I will also continue to go through react tutorials so I will be prepared for when our first real coding sprint begins so that I can contribute to the outcome.
 
 ### How can I help someone else, or the entire team, to learn something new?
 We I-students are helping each other to understand all the new tools and frameworks we are working with, here both me and the others help each other with what we understand so far so that we all can get better. As we proceed our project, I believe other opportunities to help to learn will arise.
