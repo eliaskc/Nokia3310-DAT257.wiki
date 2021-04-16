@@ -67,3 +67,38 @@ What should be: Everyone should have a decent idea on how we are going to procee
 Feedback designed to reduce the gap: Have another meeting after we have had some contact with the contact person.
 
 # Week 4:
+
+## What do I want to learn or understand better?
+
+What is: I have the basic understanding in how to build a web application in react with a java back end. I also know the basics of connecting the backend to the front end. But I still have a lot to learn. 
+
+What should be: I should have a good understanding of how to make a web application before we begin developing it officially.
+
+Feedback designed to reduce the gap: Keep learning about react, java and especially restful to make developing the project a smooth process.
+
+## How can I help someone else, or the entire team, to learn something new?
+
+What is: Most people in the group does not have much experience in developing web apps including me. I have watched and done some tutorials this past weeks and have the basics down which I have tried to share we my team mates in our meetings as best I can. 
+
+What should be: Everyone should feel somewhat confident in building a web app from scratch using react and java.
+
+Feedback designed to reduce the gap: I should share all my knowledge in react, java and restful to the others and explain how and what you can do. We will probably divide ourselves in different tasks so everyone does not have to have a great understanding in how everything works but should have at least a basic.
+
+## What is my contribution towards the team’s use of Scrum?
+
+What is: We have decided that Elias C is the scrum master at least for now but it could be switched in the future. As we have just made a hello world web application as of now there has not been much of a development structure. Most of what has been done has been planning, meetings and learning about the tools we are going to use. I have actively taken part in the discussions during meetings whit my own ideas.
+
+What should be: We should all be prepared to officially start the development of the project next week.
+
+Feedback designed to reduce the gap: Everyone should by now have a basic understanding of scrum and be aware of all of our plans when we start developing the app. After our first meeting with our customer we should be prepared to start working.
+
+## What is my contribution towards the team’s deliveries?
+
+What is: Our supervisor suggested we should have a basic application(like hello world) prepared for the next meeting. I suggested we should make a react app with buttons with our names that each of us add too it. This ensures react and GitHub works for everyone and everyone gets a chance to try it out. I also took part in the writing and discussion about the team reflection for this week.
+
+What should be: A basic hello world app finished with contributions from me and a team reflection.
+
+Feedback designed to reduce the gap: We finished the the hello world app and have written the team reflection so we achieved what we wanted. 
+
+
+ 
