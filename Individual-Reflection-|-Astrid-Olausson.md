@@ -31,7 +31,7 @@ I have been active in the meetings and in communicating my thoughts on what proj
 
 
 
-## Week 3:
+## Week 4:
 
 ### What do I want to learn or understand better?
 I still want to learn more about how to work with the SCRUM method and conducting the sprint backlog, create appropriate user stories etc.  Since we are making a sort of website and app mash up I also want and plan to learn a lot more about React, which we are using, through tutorials and communicating with the members in my team. 
