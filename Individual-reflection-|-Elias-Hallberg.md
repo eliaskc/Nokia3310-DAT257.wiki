@@ -35,13 +35,13 @@ I helped with the teams deliveries by giving feedback about the project scope an
 
  
 ## What do I want to learn or understand better?
-I learned a bit about scrum and how to use user stories during the lectures but still want to learn more about scrum and the process of working with coding in a group. I will be active in the meetings and supervision.
+I learned what to fokus on to start faster and alot about react this week. I want to learn more about react and how to work effectivly in group prodjekts next sprint, I will do this by reading tutorials and being active during meetings.
  
 ## How can I help someone else, or the entire team, to learn something new?
-I was not able to help anyone learn anything this week as I had not done the type of deliveries we did before. But will try to help people with code when we begin coding both what I know before and new knowledge I learn.
+I helped abit with my knowledge of git but otherwise could I not help alot as I was learning together with the others. I hope to help others learn next sprint by helping with what I have learned myself and if we begin coding, help with that too. Also hope to help with others learn how to effectivly have meetings as we have more of them.
  
 ## What is my contribution towards the team’s use of Scrum?
-The team has not begun using scrum yet so I have done nothing as of yet and will work the same way as I wrote last week.
+This week have I contributed by working towards our user stories, and helped make user stories. Also helped plan our scrum meetings. I will continue to contribute this way and also by being helpful in the scrum meetings we will have, by planing what I want from them first. 
  
 ## What is my contribution towards the team’s deliveries?
-I helped with the teams deliveries by giving feedback about the project scope and business model canvas and helping with the visual representation.
+I helped with the team reflection and wrote some code so as to show that everyone can. I will hopefully contribute by coding something useful next sprint and help with the combining of react and backend, I will do this by learning more react.
