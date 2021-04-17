@@ -14,3 +14,17 @@ Haven't started using Scrum.
  
 ## What is my contribution towards the team’s deliveries?
 Helped design the initial design of the application.
+
+## Week 4
+
+### What do I want to learn or understand better?
+Spring, a Java framework for coupling together a frontend with a Java backend.
+
+### How can I help someone else, or the entire team, to learn something new?
+Share any knowledge I can find about Spring and React.
+
+### What is my contribution towards the team’s use of Scrum?
+I try to participate in meetings and give valuable feedback.
+
+### What is my contribution towards the team’s deliveries?
+Helped set up the coding environment and made sure everything was working properly. We still haven't started to really work on the project, there's not much to work on in terms of deliveries.
