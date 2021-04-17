@@ -29,3 +29,19 @@ The team has not begun using scrum yet so I have done nothing as of yet and will
  
 ## What is my contribution towards the team’s deliveries?
 I helped with the teams deliveries by giving feedback about the project scope and business model canvas and helping with the visual representation.
+
+
+# Week 4
+
+ 
+## What do I want to learn or understand better?
+I learned a bit about scrum and how to use user stories during the lectures but still want to learn more about scrum and the process of working with coding in a group. I will be active in the meetings and supervision.
+ 
+## How can I help someone else, or the entire team, to learn something new?
+I was not able to help anyone learn anything this week as I had not done the type of deliveries we did before. But will try to help people with code when we begin coding both what I know before and new knowledge I learn.
+ 
+## What is my contribution towards the team’s use of Scrum?
+The team has not begun using scrum yet so I have done nothing as of yet and will work the same way as I wrote last week.
+ 
+## What is my contribution towards the team’s deliveries?
+I helped with the teams deliveries by giving feedback about the project scope and business model canvas and helping with the visual representation.
