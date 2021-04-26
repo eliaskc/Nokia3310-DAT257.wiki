@@ -44,3 +44,19 @@ We haven't really started properly with SCRUM yet I think this will be easier to
 
 ### What is my contribution towards the team’s deliveries?
 I've been communicating with my team and I've participated in the meetings bringing my view on things. We have all worked together to make sure that everyone is up and running with regards to the coding and the different programs and channels we are using. This week we started to actual make the start of what is to become the app with just HelloWorld button application but I think it has worked well for everyone and we've managed to do some basic stuff besides the button, changing logo and picture etc. 
+
+
+
+## Week 5:
+
+### What do I want to learn or understand better?
+I still want to learn more about how to work with the SCRUM method and conducting the sprint backlog, create appropriate user stories etc.  Since we are making a sort of website and app mash up I also want and plan to learn a lot more about React, which we are using, through tutorials and communicating with the members in my team. 
+
+### How can I help someone else, or the entire team, to learn something new?
+I will do my best to try and learn about React and the different channels we are using. Communicating with my team and helping whenever I can. The next week we are also going to meet with the boss of Hamncafét Gullholmen who we are creating the app for which is exciting and that will bring in new perspectives on the project. 
+
+### What is my contribution towards the team’s use of Scrum?
+We haven't really started properly with SCRUM yet I think this will be easier to answer after this week! But I've followed the first task in Trello. 
+
+### What is my contribution towards the team’s deliveries?
+I've been communicating with my team and I've participated in the meetings bringing my view on things. We have all worked together to make sure that everyone is up and running with regards to the coding and the different programs and channels we are using. This week we started to actual make the start of what is to become the app with just HelloWorld button application but I think it has worked well for everyone and we've managed to do some basic stuff besides the button, changing logo and picture etc. 
