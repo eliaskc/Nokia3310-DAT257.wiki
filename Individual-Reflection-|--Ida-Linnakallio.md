@@ -43,3 +43,19 @@ I am active in meetings and together with the others we make sure to keep the me
 
 ### What is my contribution towards the team’s deliveries?
 I have contributed by making my own button in our hello-world demonstration and also together with the others changed the logo to Hamncaféts logo as well as the name on the site so we can show our stakeholder that it can look almost like an iOS/android app even if it is a web application. I have also documented some of our discussions in our team reflection. We all have been active in meetings and discussions which also is important for our project to proceed in the pace we want.
+
+
+## Week 5:
+
+
+### What do I want to learn or understand better?
+Right now I have some understanding in Java but I want to improve this and also learn to understand REACT better, more specifically how to connect the different components we are using (front-, backend and database) to each other.To achieve this I will research it and testing it in. 
+
+### How can I help someone else, or the entire team, to learn something new?
+We have splitted our former working groups into new groups with members from both I and IT. So this sprint we'll work on user stories and tasks related to both react and database where I can assist the IT students who haven't read any database course. Also by working together irl which my working group has decided to do I believe it will come more natural that we share our knowledges and help each other.
+
+### What is my contribution towards the team’s use of Scrum?
+I am active and contribute to our team discussions like all our team members do. I also reflect over what I personally have experienced as areas of improvements in our way of working and brought them up on team reflections along with suggestions on how to improve them. 
+
+### What is my contribution towards the team’s deliveries?
+I have together with my working group for last week created the database consisting of tables, views and triggers enabling creating and storing bookings that we will connect the backend to.
