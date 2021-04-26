@@ -100,5 +100,36 @@ What should be: A basic hello world app finished with contributions from me and 
 
 Feedback designed to reduce the gap: We finished the the hello world app and have written the team reflection so we achieved what we wanted. 
 
+# Week 5:
 
- 
+## What do I want to learn or understand better?
+
+What is: We have created a backend and a frontend that are connected. A database have been designed but not implemented.
+
+What should be: All parts of the project should be connected and be able to work.
+
+Feedback designed to reduce the gap: Connect and deploy the database so the backend can store, update, delete data dynamically.
+
+## How can I help someone else, or the entire team, to learn something new?
+
+What is: I have learned a lot at this point about APIs which is an important part of the project at this point. I have tried to share my knowledge with my teammates and tried to document all API:s.
+
+What should be: Everyone should feel confident in using the API:s in the project.
+
+Feedback designed to reduce the gap: Keep sharing my knowledge and always document API:s rigorously.
+
+## What is my contribution towards the team’s use of Scrum?
+
+What is: I have partaken in the team meetings as usual. I have worked on the user story 1.5 to show data from the back end to the front end.
+
+What should be: We overestimated the complexity of this weeks user story and only assigned one.
+
+Feedback designed to reduce the gap: We should become better at estimating time and complexity of user stories. For next sprint we should do a user story of larger scope with more tasks and/or more user stories assigned.
+
+## What is my contribution towards the team’s deliveries?
+
+What is: I took part in our weekly sprint and team reflection.
+
+What should be: A finished reflection
+
+Feedback designed to reduce the gap: none this week
