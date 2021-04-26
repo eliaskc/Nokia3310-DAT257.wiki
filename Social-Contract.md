@@ -1,6 +1,6 @@
 Social Contract
 Möten
-* Vi har veckliga möten varje torsdag då samtliga gruppmedlemmar deltar och vi går igenom vad som gjorts i veckan, team reflections, planering inför kommande sprint, etc. Mötestillfället är inte hugget i sten utan kan justeras vid behov.
+* Vi har veckliga möten varje måndag då samtliga gruppmedlemmar deltar och vi går igenom vad som gjorts i veckan, team reflections, planering inför kommande sprint, etc. Mötestillfället är inte hugget i sten utan kan justeras vid behov.
 * Vi kommer i tid till möten. Om man inte kan delta i ett möte kommunicerar vi detta till gruppen dagen innan.
 * Vi kommer förberedda inför möten - punkter som ska tas upp läggs in mötesprotokollet innan mötets start av samtliga medlemmar.
 * Viktiga beslut tas upp med hela gruppen innan de genomförs.
