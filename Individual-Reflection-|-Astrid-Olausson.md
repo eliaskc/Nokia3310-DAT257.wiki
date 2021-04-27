@@ -47,16 +47,14 @@ I've been communicating with my team and I've participated in the meetings bring
 
 
 
-## Week 5:
+What do I want to learn or understand better?
+I want to learn more about React and how to connect the differens parts we've started to make: frontend, backend and the database. How to make them work together as one. As of right now I have the most understanding about the database since that's what I've been working with so I also want to understand the backend and frontend better through talking to my team mates and watching tutorials. I will ask my IT-team members a lot of questions to gain a better understanding of the parts they've worked with last sprint. 
+. 
+How can I help someone else, or the entire team, to learn something new?
+During the last sprint we worked together in smaller groups but still within our divisions - so I worked with Lisa and Ida. This sprint we've decided to divide our teams into a mix of people from I and IT. My team is a 50-50-mix and we will work with connecting the database with the backend. Here I'll be able to help a bit since I have a good understanding of how the database works and I've also worked with creating a similar one before before, so I will communicate with my group and help out as much as possible. Although my knowledge in the backend is limited so I will have to ask for much help to.
 
-### What do I want to learn or understand better?
-I still want to learn more about how to work with the SCRUM method and conducting the sprint backlog, create appropriate user stories etc.  Since we are making a sort of website and app mash up I also want and plan to learn a lot more about React, which we are using, through tutorials and communicating with the members in my team. 
+What is my contribution towards the team’s use of Scrum?
+I've been active in all our group meetings and communicated my thoughts and visions. I've followed our user stories and tasks in trello together with my team mates. As well as helped with creating them and effort estimating. Also thinking of things to bring up in the team reflection and sprint retrospective. I think I'll gain a bigger knowledge in SCRUM as I work with it and my contribution and roll will become more clear. 
 
-### How can I help someone else, or the entire team, to learn something new?
-I will do my best to try and learn about React and the different channels we are using. Communicating with my team and helping whenever I can. The next week we are also going to meet with the boss of Hamncafét Gullholmen who we are creating the app for which is exciting and that will bring in new perspectives on the project. 
-
-### What is my contribution towards the team’s use of Scrum?
-We haven't really started properly with SCRUM yet I think this will be easier to answer after this week! But I've followed the first task in Trello. 
-
-### What is my contribution towards the team’s deliveries?
-I've been communicating with my team and I've participated in the meetings bringing my view on things. We have all worked together to make sure that everyone is up and running with regards to the coding and the different programs and channels we are using. This week we started to actual make the start of what is to become the app with just HelloWorld button application but I think it has worked well for everyone and we've managed to do some basic stuff besides the button, changing logo and picture etc. 
+What is my contribution towards the team’s deliveries?
+This sprint I've worked mainly with the database, together with Lisa and Ida, which turned out to be a bit more effort than we first estimated, creating tables, views and reasonable triggers. I've also participated in our meetings regarding the team reflection and sprint retrospective, contributing my view.
