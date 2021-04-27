@@ -57,6 +57,9 @@ During the last sprint we worked together in smaller groups but still within our
 
 ### What is my contribution towards the team’s use of Scrum?
 I've been active in all our group meetings and communicated my thoughts and visions. I've followed our user stories and tasks in trello together with my team mates. As well as helped with creating them and effort estimating. Also thinking of things to bring up in the team reflection and sprint retrospective. I think I'll gain a bigger knowledge in SCRUM as I work with it and my contribution and roll will become more clear. 
+The past sprint we also lacked a bit in effort estimation and this sprint we need to improve this as well as making several and easier manageable tasks for the sprint, break our user stories down to smaller tasks which fits within the time limit for one sprint by a good margin. 
+We also need to work more vertically amongst our smaller groups, hopefully the split across the two divisions has helped with this a bit. 
+
 
 ### What is my contribution towards the team’s deliveries?
 This sprint I've worked mainly with the database, together with Lisa and Ida, which turned out to be a bit more effort than we first estimated, creating tables, views and reasonable triggers. I've also participated in our meetings regarding the team reflection and sprint retrospective, contributing my view.
