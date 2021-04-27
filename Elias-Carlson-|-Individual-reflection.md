@@ -41,3 +41,17 @@ We decided that I should be the team's scrum master which means I will be taking
 
 ### What is my contribution towards the team’s deliveries?
 This week we delivered a first React app where we have a few simple buttons with arbitrary functionality to show we can create a React app. I helped guide the members new to git and React to get started with using branches, pushing & pulling etc. 
+
+## Week 5:
+
+### What do I want to learn or understand better?
+Mainly I want to get a better understanding of Spring Boot and how it works when using an API. I'll mostly do this by working with Spring in the project and through that understand more about how it works. If I feel like something is confusing, I will find resources online that can explain it.
+
+### How can I help someone else, or the entire team, to learn something new?
+By helping to answer questions that come up relating mainly to React, Java and sass.
+
+### What is my contribution towards the team’s use of Scrum?
+As the scrum master I have been the one to 'lead' our meetings and have tried to make sure that we do the things we need to.
+
+### What is my contribution towards the team’s deliveries?
+Me and Arvid worked on the implementation of the Spring backend of our application. However, most of the work was done by Arvid as he tried some on his own one night and realized it was not much work so finished nearly all of it.
