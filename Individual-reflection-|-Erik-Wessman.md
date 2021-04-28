@@ -28,3 +28,17 @@ I try to participate in meetings and give valuable feedback.
 
 ### What is my contribution towards the team’s deliveries?
 Helped set up the coding environment and made sure everything was working properly. We still haven't started to really work on the project, there's not much to work on in terms of deliveries.
+
+## Week 5:
+
+## What do I want to learn or understand better?
+SQL and Spring (Java), as well as how to efficiently implement React elements.
+
+## How can I help someone else, or the entire team, to learn something new?
+
+
+## What is my contribution towards the team’s use of Scrum?
+Provide useful feedback and participation in meetings.
+
+## What is my contribution towards the team’s deliveries?
+Helped with team reflection, started working on the frontend of the project
