@@ -50,10 +50,10 @@ I helped with the team reflection and wrote some code so as to show that everyon
 # Week 5
  
 ## What do I want to learn or understand better?
-I learned what to fokus on to start faster and alot about react this week. I want to learn more about react and how to work effectivly in group prodjekts next sprint, I will do this by reading tutorials and being active during meetings.
+I learned alot about react, spring and how to estimate user stories better. This aswell as other programing is what I want to learn more next sprint aswell which I will do by working.
  
 ## How can I help someone else, or the entire team, to learn something new?
-I helped abit with my knowledge of git but otherwise could I not help alot as I was learning together with the others. I hope to help others learn next sprint by helping with what I have learned myself and if we begin coding, help with that too. Also hope to help with others learn how to effectivly have meetings as we have more of them.
+I ave helped abit with my previous knowledge of react and helped my partner learn new things. Everyone in the group also helped eachother about how to estimate better in the future. I want to continue to help this way by teaching things I know about programing and help aswell as learn new things about scrum and programing while working with it.
  
 ## What is my contribution towards the team’s use of Scrum?
 This week have I contributed by working towards our user stories, and helped make user stories. Also helped plan our scrum meetings. I will continue to contribute this way and also by being helpful in the scrum meetings we will have, by planing what I want from them first. 
