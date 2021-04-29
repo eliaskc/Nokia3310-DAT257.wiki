@@ -56,7 +56,7 @@ I learned alot about react, spring and how to estimate user stories better. This
 I ave helped abit with my previous knowledge of react and helped my partner learn new things. Everyone in the group also helped eachother about how to estimate better in the future. I want to continue to help this way by teaching things I know about programing and help aswell as learn new things about scrum and programing while working with it.
  
 ## What is my contribution towards the team’s use of Scrum?
-This week have I contributed by working towards our user stories, and helped make user stories. Also helped plan our scrum meetings. I will continue to contribute this way and also by being helpful in the scrum meetings we will have, by planing what I want from them first. 
+This week have I contributed by working towards our user stories, and helped with estimating user stories and when we realized that we had estimated wrongly did I help with learing what we did wrong and what we could do the rest of the sprint.
  
 ## What is my contribution towards the team’s deliveries?
-I helped with the team reflection and wrote some code so as to show that everyone can. I will hopefully contribute by coding something useful next sprint and help with the combining of react and backend, I will do this by learning more react.
+I helped with the team reflection and wrote some code that would have value to the costumer while the other group worked on more things that would not be seen as easy.
