@@ -55,3 +55,17 @@ As the scrum master I have been the one to 'lead' our meetings and have tried to
 
 ### What is my contribution towards the team’s deliveries?
 Me and Arvid worked on the implementation of the Spring backend of our application. However, most of the work was done by Arvid as he tried some on his own one night and realized it was not much work so finished nearly all of it.
+
+## Week 6:
+
+### What do I want to learn or understand better?
+How to work efficiently with scrum and get the most out of its advantages. This is something that is ongoing throughout the course and I feel that I, and the team, is getting better at it week by week.
+
+### How can I help someone else, or the entire team, to learn something new?
+By helping to answer questions that come up relating mainly to React, Java and sass, same as last week.
+
+### What is my contribution towards the team’s use of Scrum?
+I have continued to lead our meetings as well as contribute to the development along with the rest of team.
+
+### What is my contribution towards the team’s deliveries?
+This week we delivered the possibility for booking's to be added to the database which mainly I and Arvid worked on. 
