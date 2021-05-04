@@ -133,3 +133,37 @@ What is: I took part in our weekly sprint and team reflection.
 What should be: A finished reflection
 
 Feedback designed to reduce the gap: none this week
+
+# Week 6:
+
+## What do I want to learn or understand better?
+
+What is: As it is the application is unsecured and cannot be used in its current state without potentially leaking information.
+
+What should be: I should work towards securing the web app.
+
+Feedback designed to reduce the gap: Start researching authentication and JWT.
+
+## How can I help someone else, or the entire team, to learn something new?
+
+What is: I still feel I have the most knowledge in our API:s which I could share with others better.
+
+What should be: Everyone should feel confident in using the API:s in the project.
+
+Feedback designed to reduce the gap: Keep sharing my knowledge and always document API:s rigorously.
+
+## What is my contribution towards the team’s use of Scrum?
+
+What is: I have partaken in the team meetings as usual. I have worked on the user stories 1.2.x this week.
+
+What should be: This time we underestimated the user stories.
+
+Feedback designed to reduce the gap: We should become better at estimating time and complexity of user stories. Next time we should be closer to estimating the true complexity of the user story.
+
+## What is my contribution towards the team’s deliveries?
+
+What is: I took part in our weekly sprint and team reflection. I helped finish the 1.2.X user stories and I also deployed the web app to heroku so that we could show our progress to our customer
+
+What should be: A finished reflection and finished user stories.
+
+Feedback designed to reduce the gap: none this week
