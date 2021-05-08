@@ -61,17 +61,18 @@ This week have I contributed by working towards our user stories, and helped wit
 ## What is my contribution towards the team’s deliveries?
 I helped with the team reflection and wrote some code that would have value to the costumer while the other group worked on more things that would not be seen as easy.
 
-________
+
 # Week 6
+
  
 ## What do I want to learn or understand better?
-I learned alot about react, spring and how to estimate user stories better. This aswell as other programing is what I want to learn more next sprint aswell which I will do by working.
+I want to learn how to work better with scrum and the process of making something. This have I been working on during the week and I fell like i am getting better with the more I work.
  
 ## How can I help someone else, or the entire team, to learn something new?
-I ave helped abit with my previous knowledge of react and helped my partner learn new things. Everyone in the group also helped eachother about how to estimate better in the future. I want to continue to help this way by teaching things I know about programing and help aswell as learn new things about scrum and programing while working with it.
+I have mostly helped by searching for solutions, giving ideas and testing ideas for what we did in our small group and will mostly continue to do that as most of what I know from before no longer is applicable more than for me to get ideas that may work from. 
  
 ## What is my contribution towards the team’s use of Scrum?
-This week have I contributed by working towards our user stories, and helped with estimating user stories and when we realized that we had estimated wrongly did I help with learing what we did wrong and what we could do the rest of the sprint.
+I have given my thought during review and reflections and helped plan. I have also tried to help with some confusions we have had regarding how big and small user stories have been. 
  
 ## What is my contribution towards the team’s deliveries?
-I helped with the team reflection and wrote some code that would have value to the costumer while the other group worked on more things that would not be seen as easy.
+I worked mostly on trying to make sure that we had a wizard for users to use and that we could recieve what the user inputed and do something with it. I also tested some of the other groups pull requests where I had to install some things.
