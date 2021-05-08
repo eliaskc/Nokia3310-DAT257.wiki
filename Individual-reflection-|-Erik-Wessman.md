@@ -42,3 +42,17 @@ Provide useful feedback and participation in meetings.
 
 ## What is my contribution towards the team’s deliveries?
 Helped with team reflection, started working on the frontend of the project
+
+## Week 6:
+
+## What do I want to learn or understand better?
+Conventions for React and how to couple pages together the correct way.
+
+## How can I help someone else, or the entire team, to learn something new?
+Walk through my contributions in the front end part of the code. Some things may be difficult to understand without experience in React.
+
+## What is my contribution towards the team’s use of Scrum?
+I'm continuing to try to add valuable feedback. 
+
+## What is my contribution towards the team’s deliveries?
+Added features in the front end that communicate with the backend to fetch and display data from the database.
