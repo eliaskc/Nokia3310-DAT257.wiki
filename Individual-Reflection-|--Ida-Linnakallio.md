@@ -59,3 +59,18 @@ I am active and contribute to our team discussions like all our team members do.
 
 ### What is my contribution towards the team’s deliveries?
 I have together with my working group for last week created the database consisting of tables, views and triggers enabling creating and storing bookings that we will connect the backend to.
+
+## Week 6:
+
+
+### What do I want to learn or understand better?
+I want to better understand how functions work in REACT and their syntax so the website does actions when you press a button for example. 
+
+### How can I help someone else, or the entire team, to learn something new?
+I can help by looking up things on the internet that we need to know and recap the others of what I have learned. 
+
+### What is my contribution towards the team’s use of Scrum?
+I am active during discussions and sprint planning meetings. 
+
+### What is my contribution towards the team’s deliveries?
+I sat with other students and fixed the next and previous buttons as well as contact button that should only be seen on the front page. I also contributed some in the design of the project.
