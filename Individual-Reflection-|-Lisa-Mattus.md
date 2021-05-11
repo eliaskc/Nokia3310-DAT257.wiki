@@ -80,7 +80,6 @@ I helped increased usability of the app according to our stakeholder's wishes.
 
 ## Week 7:
 
-
 ### What do I want to learn or understand better?
 I would like to learn more about how functions work in javascript. I can copy other functions and change the code so that it does something new, but I would like to understand more about the different parts.
 
