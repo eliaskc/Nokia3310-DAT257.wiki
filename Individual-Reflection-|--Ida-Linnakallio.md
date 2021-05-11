@@ -74,3 +74,18 @@ I am active during discussions and sprint planning meetings.
 
 ### What is my contribution towards the team’s deliveries?
 I sat with other students and fixed the next and previous buttons as well as contact button that should only be seen on the front page. I also contributed some in the design of the project.
+
+## Week 7:
+
+
+### What do I want to learn or understand better?
+So far I understand the basics of REACT and styling in sass, but I want to get even better at it, and continue to learn how functions and dynamic processes work in REACT/js.
+
+### How can I help someone else, or the entire team, to learn something new?
+Right now we are all learning new things and we help each other by researching the problems we face and how to solve them then show the others and share the knowledge we have looked up.
+
+### What is my contribution towards the team’s use of Scrum?
+I am still active in team discussions, meetings with handledare and with our external stakeholder.
+
+### What is my contribution towards the team’s deliveries?
+I have together with my coding group for this week added a few functionalities that will make the user interface easier to understand as requested from our stakeholder and designed the web application. 
