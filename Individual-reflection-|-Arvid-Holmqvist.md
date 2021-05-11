@@ -167,3 +167,37 @@ What is: I took part in our weekly sprint and team reflection. I helped finish t
 What should be: A finished reflection and finished user stories.
 
 Feedback designed to reduce the gap: none this week
+
+# Week 7:
+
+## What do I want to learn or understand better?
+
+What is: The program is almost finished from a purely functional and visual standpoint but still lacks any security and exposes a lot of inner data.
+
+What should be: I want to learn how to secure the app so that it can be properly deployed for production.
+
+Feedback designed to reduce the gap: I should find all the aspects of the project that is unsecured right now and research how to secure it properly. Should also consider letting someone with more knowledge on the subject take a look at the project.
+
+## How can I help someone else, or the entire team, to learn something new?
+
+What is: 
+
+What should be: In my opinion we are not utilizing the backend and Java spring to its full potential. I am not an expert on Java spring but I do have some knowledge that I should perhaps try to share.
+
+Feedback designed to reduce the gap: Try to suggests and teach some more Java spring to others.
+
+## What is my contribution towards the team’s use of Scrum?
+
+What is: I have partaken in the team meetings as usual. I have kept helping with user stories and to try to get an appropriate effort estimation. This week me and Elias C finished the user stories related to staff page. We have had some problems with our user stories and tasks not getting merging in time. We have updated our policy on code review in response.
+
+What should be: We should be better at estimating our user stories as we still miss estimated some of them however it's better than last week. We have a new code review process requiring less people to accept a pull request.
+
+Feedback designed to reduce the gap: We should become better at estimating time and complexity of user stories. Hopefully also have our dev branch updated and merged in time this week.
+
+## What is my contribution towards the team’s deliveries?
+
+What is: I took part in our weekly sprint and team reflection. I helped finish the user stories related to the staff pages such as displaying a list of bookings and adding, deleting and editing bookings in that list. We had some issues with editing and adding bookings so we had to create a new user stories for next week to fix those issues.
+
+What should be: A finished reflection and finished user stories. Also finishing the fixes we could not fix this week.
+
+Feedback designed to reduce the gap: Plan out the new user stories.
