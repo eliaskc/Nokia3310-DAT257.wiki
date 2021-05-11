@@ -68,15 +68,16 @@ This sprint I've worked mainly with the database, together with Lisa and Ida, wh
 ## Week 6: - med it arvid och elias gjorde design layout
 
 ### What do I want to learn or understand better?
-
+I want to learn how to change things effectively in the frontend and become more confident with React and styling in sass. I will do this by asking my team mates who now more and the ones who want to learn so we can help each other. I also want become better on how to create user stories and tasks that are of a good size for each sprint and how to effort estimate them better. 
 
 ### How can I help someone else, or the entire team, to learn something new?
-
+I help by communicating and giving my view on things and teaching out the things that I know and learn through the course. We can all learn better if we learn together and spread the knowledge that exists among us. I think this has worked good so far because the people who have the most knowledge in one area has taken the lead but also helped the rest to understand and learn better.
 
 ### What is my contribution towards the team’s use of Scrum?
+I've taken part in the meetings and the live group sessions that we've had together. I've continued to stay active in the meetings and participate in the discussions that are taking part in the group. This sprint I've also, as before, followed our communal trello where we have the user stories and tasks and helped to create and assign them as well. This sprint we accomplished a lot and I think we took good advantage of the feedback from last sprint. This has helped us to reshape our way of creating manageable user stories and tasks and also work more vertically. 
 
 ### What is my contribution towards the team’s deliveries?
-
+Besides taking part in the different meetings where we made our team reflection and sprint retrospective and also created and assigned the different user stories and tasks I've worked together with Lisa, Arvid and Elias in the start and tried to connect the database with the backend. I also worked with the design layout of the web application and how the buttons text etc should look and user functions of the site. 
 
 
 
