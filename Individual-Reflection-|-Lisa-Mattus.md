@@ -45,3 +45,50 @@ I participate actively in our meetings, just like the other team members, and tr
 
 ### What is my contribution towards the team’s deliveries?
 This week was primarily about setting up the code environment and creating a simple React app to show our external stakeholder and since I'm not familiar with React yet, I didn’t contribute very much to the code except for adding a button. I had a meeting with the external stakeholder where we discussed the desired functions and prioritized them in a document according to his expectations. 
+
+
+## Week 5:
+
+### What do I want to learn or understand better?
+I have some previous knowledge in Java, but haven't used it in a while and so I would like to refresh this.  
+
+### How can I help someone else, or the entire team, to learn something new?
+Once again it's primarily about helping the other team members learn by learning together. Both in react and in Java.
+
+### What is my contribution towards the team’s use of Scrum?
+Just like all other team members, I am active in our meetings and prepare the sprint review meetings with our external stakeholder.
+
+### What is my contribution towards the team’s deliveries?
+I structured and created the database along with two other team members.
+
+
+## Week 6:
+
+### What do I want to learn or understand better?
+I want to learn more about how functions work in javascript.
+
+### How can I help someone else, or the entire team, to learn something new?
+I can help some other team members learn more by learning together. Again.
+
+### What is my contribution towards the team’s use of Scrum?
+I am active in meetings and prepare the sprint review meetings with the external stakeholder.
+
+### What is my contribution towards the team’s deliveries?
+I helped increased usability of the app according to our stakeholder's wishes.
+
+
+
+## Week 7:
+
+
+### What do I want to learn or understand better?
+I would like to learn more about how functions work in javascript. I can copy other functions and change the code so that it does something new, but I would like to understand more about the different parts.
+
+### How can I help someone else, or the entire team, to learn something new?
+Maybe learn help some other team members learn how functions work by learning together.
+
+### What is my contribution towards the team’s use of Scrum?
+I am active in meetings and prepare the sprint review meetings with the external stakeholder.
+
+### What is my contribution towards the team’s deliveries?
+This I helped create instructions for downloading the web application as an app on mobile phones and increased the usability according to our stakeholders wishes.
