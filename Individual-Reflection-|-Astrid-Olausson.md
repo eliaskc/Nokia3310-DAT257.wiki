@@ -68,7 +68,7 @@ This sprint I've worked mainly with the database, together with Lisa and Ida, wh
 ## Week 6:
 
 ### What do I want to learn or understand better?
-I want to learn how to change things effectively in the frontend and become more confident with React and styling in sass. I will do this by asking my team mates who know more and the ones who want to learn so we can help each other. I also want to become better on how to create user stories and tasks that are of a good size for each sprint and how to effort estimate them better. 
+I want to learn how to change things effectively in the frontend and become more confident with React and styling in sass. I will do this by asking my team mates who know more and the ones who want to learn so we can help each other. I also want to become better on creating user stories and tasks that are of a good size for each sprint and effort estimating them. 
 
 ### How can I help someone else, or the entire team, to learn something new?
 I help by communicating and giving my view on things and teaching out the things that I know and learn through the course. We can all learn better if we learn together and spread the knowledge that exists among us. I think this has worked good so far because the people who have the most knowledge in one area has taken the lead but also helped the rest to understand and learn better.
