@@ -68,18 +68,15 @@ This sprint I've worked mainly with the database, together with Lisa and Ida, wh
 ## Week 6: - med it arvid och elias gjorde design layout
 
 ### What do I want to learn or understand better?
-I want to learn more about React and how to connect the differens parts we've started to make: frontend, backend and the database. How to make them work together as one. As of right now my understanding lies mainly within the database since that's what I've been working with so I also want to understand the backend and frontend better through talking to my team mates and watching tutorials. I will ask my IT-team members a lot of questions to gain a better understanding of the parts they've worked with last sprint. 
+
 
 ### How can I help someone else, or the entire team, to learn something new?
-During the last sprint we worked together in smaller groups but still within our divisions - so I worked with Lisa and Ida. This sprint we've decided to divide our teams into a mix of people from I and IT. My team is a 50-50-mix and we will work with connecting the database with the backend. Here I'll be able to help a bit since I have a good understanding of how the database works and I've also worked with creating one before, so I will communicate with my group and help out as much as possible. Although my knowledge in the backend is limited so I will have to ask for much help too.
+
 
 ### What is my contribution towards the team’s use of Scrum?
-I've been active in all our group meetings and communicated my thoughts and visions. I've followed our user stories and tasks in trello together with my team mates. As well as helped with creating them and effort estimating. Also thinking of things to bring up in the team reflection and sprint retrospective. I think I'll gain a bigger knowledge in SCRUM as I work with it and my contribution and roll will become more clear. 
-The past sprint we also lacked a bit in effort estimation and this sprint we need to improve this as well as making several and easier manageable tasks for the sprint, break our user stories down to smaller tasks which fits within the time limit for one sprint by a good margin. 
-We also need to work more vertically amongst our smaller groups, hopefully the split across the two divisions has helped with this a bit. 
 
 ### What is my contribution towards the team’s deliveries?
-This sprint I've worked mainly with the database, together with Lisa and Ida, which turned out to be a bit more effort than we first estimated, creating tables, views and reasonable triggers. I've also participated in our meetings regarding the team reflection and sprint retrospective, contributing my view.
+
 
 
 
