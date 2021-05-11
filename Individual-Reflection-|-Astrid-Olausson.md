@@ -83,7 +83,7 @@ This sprint I've worked mainly with the database, together with Lisa and Ida, wh
 
 
 
-## Week 7: - med ida lisa - stressigt pga kandidat men användarvänlighet hur den ser ut och knapp för att ladda ner och redigerat loggan så att den är bra
+## Week 7:
 
 ### What do I want to learn or understand better?
 I want to gain a better understanding about functions in React and how to use them in a more effective way. Also to be able to navigate around the frontend a bit better and where the things belong and become even better in sass and styling. I plan to do so by discussing it with my team and watching a bit of youtube videos and of course practice this in the actual frontend.
@@ -92,7 +92,7 @@ I want to gain a better understanding about functions in React and how to use th
 I will do my best to help the group with the things I know. We all help each other since it's a lot of new things to work with. Especially for us from Industriel Economics I think.
 
 ### What is my contribution towards the team’s use of Scrum?
-I have continued to be active in group meetings and giving my ideas. I've worked with the tasks and user stories we created together in trello and tried to follow the SCRUM way of working.  
+I have continued to be active in group meetings and giving my ideas. I've worked with the tasks and user stories we created together in trello and tried to follow the SCRUM way of working. Both this sprint and the last one we've struggled with merging everything we've done so our velocity haven't been as high as it could be so this next sprint we revisioned our definition of done to make it easier to get code accepted for the merge. 
 
 ### What is my contribution towards the team’s deliveries?
 This sprint I've worked together with Lisa and Ida but we've been sitting together with the rest of team mates mostly (we find it easier to divide the smaller groups within our sections because it's much easier to match schedules). We've mainly worked with usability, making the app easier to use for the customers, as was requested from our external stakeholder,  and clarified many of the apps functions for the users. We've also created instructions on how to download the app etc and worked with the design of the application and fixing the logo. I've also participated in the team meetings regarding sprint retrospective and team reflection and contributed to what we arrived at there. 
