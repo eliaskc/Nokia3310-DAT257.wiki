@@ -81,7 +81,7 @@ I worked mostly on trying to make sure that we had a wizard for users to use and
 # Week 7
 
 ## What do I want to learn or understand better?
-I want to learn how to work better with scrum and the process of making something. This have I been working on during the week and I fell like i am getting better with the more I work.
+I have learned more about scrum and the process toghether with the team. I also wan to learn more coding which I have done by rying and searching for solutions to problems.
  
 ## How can I help someone else, or the entire team, to learn something new?
 I have mostly helped by searching for solutions, giving ideas and testing ideas for what we did in our small group and will mostly continue to do that as most of what I know from before no longer is applicable more than for me to get ideas that may work from. 
