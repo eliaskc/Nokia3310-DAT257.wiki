@@ -57,7 +57,7 @@ I'm continuing to try to add valuable feedback.
 ## What is my contribution towards the team’s deliveries?
 Added features in the front end that communicate with the backend to fetch and display data from the database.
 
-## Week 6:
+## Week 7:
 
 ## What do I want to learn or understand better?
 
