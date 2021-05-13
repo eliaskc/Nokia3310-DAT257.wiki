@@ -84,10 +84,10 @@ I worked mostly on trying to make sure that we had a wizard for users to use and
 I have learned more about scrum and the process toghether with the team. I also wan to learn more coding which I have done by rying and searching for solutions to problems.
  
 ## How can I help someone else, or the entire team, to learn something new?
-I have mostly helped by searching for solutions, giving ideas and testing ideas for what we did in our small group and will mostly continue to do that as most of what I know from before no longer is applicable more than for me to get ideas that may work from. 
+Same as least week have I mostly helped by searching for solutions, giving ideas and testing ideas for what we did in our small group. Mostly about react and react forms as that is what we worked mostly wih this week. I will continue to do this. 
  
 ## What is my contribution towards the team’s use of Scrum?
-I have given my thought during review and reflections and helped plan. I have also tried to help with some confusions we have had regarding how big and small user stories have been. 
+Same as last week have I given my thoughts during review/reflections and helped plan/make new user stories. I will continue with this and make sure that we can continue to get better att estimating user stories. 
  
 ## What is my contribution towards the team’s deliveries?
-I worked mostly on trying to make sure that we had a wizard for users to use and that we could recieve what the user inputed and do something with it. I also tested some of the other groups pull requests where I had to install some things.
+I worked mostly on making sure that our wizard had forms that only took in certain information so that it gave correct information. I will continue to work on forms as I now will make sure that there is a password to get into the page with bookings.
