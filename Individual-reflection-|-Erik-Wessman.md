@@ -56,3 +56,13 @@ I'm continuing to try to add valuable feedback.
 
 ## What is my contribution towards the team’s deliveries?
 Added features in the front end that communicate with the backend to fetch and display data from the database.
+
+## Week 6:
+
+## What do I want to learn or understand better?
+
+## How can I help someone else, or the entire team, to learn something new?
+
+## What is my contribution towards the team’s use of Scrum?
+
+## What is my contribution towards the team’s deliveries?
