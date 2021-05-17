@@ -82,4 +82,18 @@ The whole team is getting more even in terms of knowledge with the different too
 I have continued to lead our meetings as well as contribute to the development along with the rest of team, just like the previous weeks.
 
 ### What is my contribution towards the team’s deliveries?
-This week my contribution was work regarding the staff page and specifically adding support for staff to add new and change existing bookings.
+This week my contribution was work regarding the staff page and specifically adding support for staff to see bookings.
+
+## Week 6:
+
+### What do I want to learn or understand better?
+How it works to host a site using heroku and or one.com, with frontend, backend and database.
+
+### How can I help someone else, or the entire team, to learn something new?
+Just like last week we're getting closer and closer in terms of knowledge but I will try to help wherever I can in regards to git & sass mainly.
+
+### What is my contribution towards the team’s use of Scrum?
+I have continued to lead our meetings as well as contribute to the development along with the rest of team, just like the previous weeks.
+
+### What is my contribution towards the team’s deliveries?
+This week my contribution was work regarding the staff page and specifically adding support for staff to add new and change existing bookings, as well as see info how much of the tables/seats are reserved.
