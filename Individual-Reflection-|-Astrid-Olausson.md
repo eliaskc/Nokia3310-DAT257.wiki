@@ -106,7 +106,7 @@ I still wan to learn more on how to use functions in React better and how to nav
 I try to help as much as I can by bringing in my view and communicating my knowledge and advice from team members to the ones in the team who need help. I'll do my best to not lock myself down on one solution and try to bring a fresh perspective and many new suggestions to problems we face in the team. 
 
 ### What is my contribution towards the team’s use of Scrum?
-I'm still active in group meetings and try my best to communicate out my ideas and understand my team mates thoughts on things. I've participated in the team reflections and retrospectives and also helped to create and assign the trello tasks and user stories. 
+I'm still active in group meetings and try my best to communicate out my ideas and understand my team mates thoughts on things. I've participated in the team reflections and retrospectives and also helped to create and assign the trello tasks and user stories and followed the ones assigned to me during the sprint. 
 
 ### What is my contribution towards the team’s deliveries?
 During the sprint I've mainly worked together with Lisa and Ida and we've worked on our assigned trello tasks and made sure that they merge with the rest of the teams contributions. I've also taken part in the group submissions, team reflection, sprint retrospective etc. 
