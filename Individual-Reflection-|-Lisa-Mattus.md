@@ -91,3 +91,20 @@ I am active in meetings and prepare the sprint review meetings with the external
 
 ### What is my contribution towards the team’s deliveries?
 This I helped create instructions for downloading the web application as an app on mobile phones and increased the usability according to our stakeholders wishes.
+
+
+
+
+## Week 8:
+
+### What do I want to learn or understand better?
+I somewhat developed my understanding of how functions work in javascript, but would like to focus on understanding this better and learning about states also this week. I'll do this by watching tutorials.
+
+### How can I help someone else, or the entire team, to learn something new?
+Once again, I can help some other team members learn by learning together. 
+
+### What is my contribution towards the team’s use of Scrum?
+I prepare the meetings with the external stakeholder and keep contact with the external stakeholder during the sprint to ensure that we focus on the right things. By continuously discussing issues concerning effort vs. value I help to ensure that we do not put work into things that are not valuable to our external stakeholder.
+
+### What is my contribution towards the team’s deliveries?
+This week I helped adjusting the product so that it only keeps the telnr and not the email of the booking customers, according to our stakeholders issues. I also helped with fixing some other even smaller stuff.
