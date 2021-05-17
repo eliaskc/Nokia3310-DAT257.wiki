@@ -89,3 +89,19 @@ I am still active in team discussions, meetings with handledare and with our ext
 
 ### What is my contribution towards the team’s deliveries?
 I have together with my coding group for this week added a few functionalities that will make the user interface easier to understand as requested from our stakeholder and designed the web application. 
+
+
+## Week 8:
+
+
+### What do I want to learn or understand better?
+I want to learn how to deploy a website online. 
+
+### How can I help someone else, or the entire team, to learn something new?
+By learning myself and share the knowledge, but also by giving my point of view and my ideas to another team member when they are stuck on something. I might not be able to give the solution but maybe help the person see the problem from another angle and from there come up with their own solution. 
+
+### What is my contribution towards the team’s use of Scrum?
+I have together with my coding team completed the user stories we were assigned this sprint. Also engaged in discussions regarding the work process and application features. 
+
+### What is my contribution towards the team’s deliveries?
+I have helped coding and doing user stories such as checking if the user has a phone and what browser in order to provide with instructions for how to download the application to the homescreen. 
