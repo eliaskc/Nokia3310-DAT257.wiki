@@ -91,3 +91,18 @@ Same as last week have I given my thoughts during review/reflections and helped 
  
 ## What is my contribution towards the team’s deliveries?
 I worked mostly on making sure that our wizard had forms that only took in certain information so that it gave correct information. I will continue to work on forms as I now will make sure that there is a password to get into the page with bookings.
+
+
+# Week 8
+
+## What do I want to learn or understand better?
+I have learned more react and especially how to search for errors in it. I have also lerned more about databases as I have taken time to look over how ours work and more info on them as I felt that know to little. I want learn more about how to finish project with scrum by worjking on that and I want specifically nex sprint am I going to learn more how to document this kind of code as the group relized that we have been bad at documenting.
+ 
+## How can I help someone else, or the entire team, to learn something new?
+I have helped learn how to search for errors and I have helped with react forms. I hope to help with more code understanding as we are heading towards the end and everyone is more required to learn about the code to make everything work now in the end.
+ 
+## What is my contribution towards the team’s use of Scrum?
+Same as every week have I helped by making sure that the teams reflection/review/retrospective and planing have been done well and that I have done what I promissed. I hope to to the same thing next sprint. 
+ 
+## What is my contribution towards the team’s deliveries?
+I have worked on making the staff athuricaton with JWT tokens and helped with some bugs in other code. I hope to contribute by fixing comments and more code and fixes by doing what I prommised this week.
