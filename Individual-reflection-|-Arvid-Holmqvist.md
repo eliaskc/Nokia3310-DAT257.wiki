@@ -180,7 +180,7 @@ Feedback designed to reduce the gap: I should find all the aspects of the projec
 
 ## How can I help someone else, or the entire team, to learn something new?
 
-What is: 
+What is: I have helped some with the functionality with the spring boot back end and the REST APIs.
 
 What should be: In my opinion we are not utilizing the backend and Java spring to its full potential. I am not an expert on Java spring but I do have some knowledge that I should perhaps try to share.
 
@@ -201,3 +201,37 @@ What is: I took part in our weekly sprint and team reflection. I helped finish t
 What should be: A finished reflection and finished user stories. Also finishing the fixes we could not fix this week.
 
 Feedback designed to reduce the gap: Plan out the new user stories.
+
+# Week 8:
+
+## What do I want to learn or understand better?
+
+What is: The project is close to be done the two major things left are to properly secure it and to deploy it in a correct way so that it can be used in production.
+
+What should be: I want to be confident that the app is secure and how to deploy it correctly.
+
+Feedback designed to reduce the gap: Same as last week for security, the app is more secure than before but there is still work to be done. Me and Elias C are going to research the best way to deploy the app to Heroku and listen to feedback from our stake holder what they value.
+
+## How can I help someone else, or the entire team, to learn something new?
+
+What is: I have been the one who has taken responsibility for deployment to this point which I should share my knowledge with my teammates.
+
+What should be: I should share my knowledge in deployment to the rest of my team especially to Elias C as we are going to work with it this week.
+
+Feedback designed to reduce the gap: Demonstrate how to deploy.
+
+## What is my contribution towards the team’s use of Scrum?
+
+What is: I have partaken in the team meetings as usual. I have kept helping with user stories and to try to get an appropriate effort estimation. This week I helped with creating the functionality of adding, editing and removing bookings for the staff. The merging process has also improved and code quality has not been affected.
+
+What should be: This week went smoothly with user stories so it our estimations has improved. All user stories should be finished which they are and all major functionality of the app is now implemented. 
+
+Feedback designed to reduce the gap: Not much this week.
+
+## What is my contribution towards the team’s deliveries?
+
+What is: I took part in our weekly sprint and team reflection. I helped finish the user stories related to the staff pages such as implemented the functionality of adding, editing and removing bookings by the staff. The left over user stories have been done from last week. We should begin with final report and presentation.
+
+What should be: A finished reflection and finished user stories. Finished this weeks user stories and the ones left over from last week. A finished final report and presentation.
+
+Feedback designed to reduce the gap: Finish the last user stories and help with the writing of the final report and presentation.
