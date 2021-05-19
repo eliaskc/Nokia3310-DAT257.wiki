@@ -70,7 +70,7 @@ I have continued to lead our meetings as well as contribute to the development a
 ### What is my contribution towards the team’s deliveries?
 This week we delivered the possibility for booking's to be added to the database which mainly I and Arvid worked on. 
 
-## Week 6:
+## Week 7:
 
 ### What do I want to learn or understand better?
 This week an authorization method was added for the restaurant staff who will use our website, and I want to learn more about how it works as it was not me who worked on it. I will both be able to ask my team members about it and look up online how it works with tokens etc.
@@ -84,7 +84,7 @@ I have continued to lead our meetings as well as contribute to the development a
 ### What is my contribution towards the team’s deliveries?
 This week my contribution was work regarding the staff page and specifically adding support for staff to see bookings.
 
-## Week 6:
+## Week 8:
 
 ### What do I want to learn or understand better?
 How it works to host a site using heroku and or one.com, with frontend, backend and database.
