@@ -60,9 +60,27 @@ Added features in the front end that communicate with the backend to fetch and d
 ## Week 7:
 
 ## What do I want to learn or understand better?
+How React components should be built: how and when to use stateful/stateless. Send down functionality and return information etc.
 
 ## How can I help someone else, or the entire team, to learn something new?
+Walk through my additions to the frontend and share any new knowledge about React.
 
 ## What is my contribution towards the team’s use of Scrum?
 
+
 ## What is my contribution towards the team’s deliveries?
+Added form validation for the booking wizard. General work on front end functional components
+
+## Week 8:
+
+## What do I want to learn or understand better?
+JWT. Correct use of frontend to backend communication.
+
+## How can I help someone else, or the entire team, to learn something new?
+Explain JWTs and their functions to other members of the team.
+
+## What is my contribution towards the team’s use of Scrum?
+
+
+## What is my contribution towards the team’s deliveries?
+Began working on using JWTs to authenticate staff users. 
