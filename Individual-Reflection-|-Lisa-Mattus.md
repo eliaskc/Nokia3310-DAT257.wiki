@@ -108,3 +108,19 @@ I prepare the meetings with the external stakeholder and keep contact with the e
 
 ### What is my contribution towards the team’s deliveries?
 This week I helped adjusting the product so that it only keeps the telnr and not the email of the booking customers, according to our stakeholders issues. I also helped with fixing some other even smaller stuff.
+
+
+
+## Week 9:
+
+### What do I want to learn or understand better?
+I want to learn more about how Heroku, the hosting service we use for our application, works. I will do this by reading on their website and maybe watching videos on youtube about it. Also about how to take the application if something goes wrong now that our external stakeholder decided to test the application out.
+
+### How can I help someone else, or the entire team, to learn something new?
+I might be able to help our external stakeholder learn how to manage our site and a little bit about how it works if he would like to know.
+
+### What is my contribution towards the team’s use of Scrum?
+Also this week I prepared the agenda for the meeting with our external stakeholder. Just like the other team members I'm also active in our meetings and try to keep focus on what our stakeholder wants.
+
+### What is my contribution towards the team’s deliveries?
+This week I helped in creating buttons on the staff page where the staff can open/close days without bookings. I also helped with additional minor fixes and preparing the presentation and fixing the video.
