@@ -105,3 +105,19 @@ I have together with my coding team completed the user stories we were assigned 
 
 ### What is my contribution towards the team’s deliveries?
 I have helped coding and doing user stories such as checking if the user has a phone and what browser in order to provide with instructions for how to download the application to the homescreen. 
+
+## Week 9:
+
+
+### What do I want to learn or understand better?
+I want to know how to actually go live with the website and what potential risks there are when the traffic on the website will increase and various people try to use the system.
+
+
+### How can I help someone else, or the entire team, to learn something new?
+Through discussions we learn each other things. This week we have discussed a lot regarding safety and storing personal information where we have researched and discussed in order to get a full understanding of applies regarding GDPR. We have also as previous weeks researched things and given our opinions and thoughts on different matters which also is very helpful and learning.
+
+### What is my contribution towards the team’s use of Scrum?
+Contributed in discussions, meetings and team work. We have all worked together and kept up the team spirit this last sprint.
+
+### What is my contribution towards the team’s deliveries?
+Added functions for closing and opening restaurang, which means that the staff can delete all times lots for a certain day if they decide not to open the restaurant that day. My programming group also made a check-box for GDPR reasons where the customer has to give consent to handling of data, regarding this we also researched what is necessary for being allowed to store personal data. We have also done minor fixes and planned the presentation of our booking system.
