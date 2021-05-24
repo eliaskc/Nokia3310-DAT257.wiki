@@ -116,14 +116,14 @@ During the sprint I've mainly worked together with Lisa and Ida and we've worked
 ## Week 9:
 
 ### What do I want to learn or understand better?
-I want to know how to actually go live with the website and what potential risks there are when the traffic on the website will increase and various people try to use the system.
+This sprint one of the taks was to launch the site live which was accomplished at the end of the sprint and I want to learn more about how to do that and how to modify the website now that it's live. Also to solve minor bugs that expose themselves during the initial testing period. 
 
 
 ### How can I help someone else, or the entire team, to learn something new?
-Through discussions we learn each other things. This week we have discussed a lot regarding safety and storing personal information where we have researched and discussed in order to get a full understanding of what applies regarding GDPR. We have also as previous weeks researched things and given our opinions and thoughts on different matters which also is very helpful and learning.
+During all the sprints we've communicated a lot within the team and across our internal teams. I think that's helped us a lot since we have knowledge in different areas of the web application. This sprint a lot of our discussions have gone towards how to give the application a reasonable level of security for the input data and user information. GDPR and security was a new area for all of us so here we really had to help each other learn new stuff. 
 
 ### What is my contribution towards the team’s use of Scrum?
-Contributed in discussions, meetings and team work. We have all worked together and kept up the team spirit this last sprint.
+Like the previous sprints I've been active in all our meetings and communicated my opinions and ideas. I've contributed to assigning the tasks in trello and followed it to know what tasks to work on. 
 
 ### What is my contribution towards the team’s deliveries?
-Added functions for closing and opening restaurang, which means that the staff can delete all times lots for a certain day if they decide not to open the restaurant that day. My programming group also made a check-box for GDPR reasons where the customer has to give consent to handling of data, regarding this we also researched what is necessary for being allowed to store personal data. We have also done minor fixes and planned the presentation of our booking system.
+I've worked in a team together with Lisa and Ida and we've mainly worked on a function for opening and closing specific days when the restaurant wants to stay closed which falls outside the normal opening days. We've also worked on some other functions as adding a GDPR check to make sure the users are okay with the information being stored in the database for as long as the booking is active. This sprint we've also started to work on our final presentation and demo of the application. 
