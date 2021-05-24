@@ -114,7 +114,7 @@ I want to know how to actually go live with the website and what potential risks
 
 
 ### How can I help someone else, or the entire team, to learn something new?
-Through discussions we learn each other things. This week we have discussed a lot regarding safety and storing personal information where we have researched and discussed in order to get a full understanding of applies regarding GDPR. We have also as previous weeks researched things and given our opinions and thoughts on different matters which also is very helpful and learning.
+Through discussions we learn each other things. This week we have discussed a lot regarding safety and storing personal information where we have researched and discussed in order to get a full understanding of what applies regarding GDPR. We have also as previous weeks researched things and given our opinions and thoughts on different matters which also is very helpful and learning.
 
 ### What is my contribution towards the team’s use of Scrum?
 Contributed in discussions, meetings and team work. We have all worked together and kept up the team spirit this last sprint.
