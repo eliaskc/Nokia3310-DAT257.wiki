@@ -97,3 +97,17 @@ I have continued to lead our meetings as well as contribute to the development a
 
 ### What is my contribution towards the team’s deliveries?
 This week my contribution was work regarding the staff page and specifically adding support for staff to add new and change existing bookings, as well as see info how much of the tables/seats are reserved.
+
+## Week 9:
+
+### What do I want to learn or understand better?
+Nada, last sprint is doneeee
+
+### How can I help someone else, or the entire team, to learn something new?
+Not in any way whatsoever.
+
+### What is my contribution towards the team’s use of Scrum?
+Have continued doing what the role of scrum master demands from me. Facing challenges only the CEO's of the world's biggest companies can relate to. Had to fire a couple of my team members too.
+
+### What is my contribution towards the team’s deliveries?
+Worked on hosting the site as well as minor bug fixes here and there.
