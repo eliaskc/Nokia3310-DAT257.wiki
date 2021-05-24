@@ -235,3 +235,37 @@ What is: I took part in our weekly sprint and team reflection. I helped finish t
 What should be: A finished reflection and finished user stories. Finished this weeks user stories and the ones left over from last week. A finished final report and presentation.
 
 Feedback designed to reduce the gap: Finish the last user stories and help with the writing of the final report and presentation.
+
+# Week 9:
+
+## What do I want to learn or understand better?
+
+What is: We are now done with the project for this course. However we will work a bit more with it to get it production ready for our customer. What I want to learn until then is how to deploy a website in a production environment.
+
+What should be: The web site should be properly deployed to be ready to used for production.
+
+Feedback designed to reduce the gap: Find ways to deploy the project.
+
+## How can I help someone else, or the entire team, to learn something new?
+
+What is: At this point the most important part is getting the app deployed. I only have basic knowledge in deployment but should share it to make it a smoother process for everyone.
+
+What should be: We should all feel comfortable deploying the website for production.
+
+Feedback designed to reduce the gap: Share all I know about deployment.
+
+## What is my contribution towards the team’s use of Scrum?
+
+What is: I have partaken in the team meetings as usual. I have kept helping with user stories and to try to get an appropriate effort estimation. This week I secured the backend together with Erik using JWT and spring security. I also helped Elias C with deployment of the site.
+
+What should be: This week went fairly smoothly although we are a bit unsure if the app is actually secured due us lacking the knowledge in security. All user stories were completed.
+
+Feedback designed to reduce the gap: Assure us the security is up to standard.
+
+## What is my contribution towards the team’s deliveries?
+
+What is: I took part in our weekly sprint and team reflection. I helped finish the user stories related to securing the backend and deploying the app. I also helped with the presentation. We should now focus on writing the final report and I should contribute towards it.
+
+What should be: A finished reflection and finished user stories. Finished this weeks user stories. The final report should be finished.
+
+Feedback designed to reduce the gap: Have a final meeting and sit down to begin writing the report.
