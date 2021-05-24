@@ -66,7 +66,7 @@ How React components should be built: how and when to use stateful/stateless. Se
 Walk through my additions to the frontend and share any new knowledge about React.
 
 ## What is my contribution towards the team’s use of Scrum?
-
+Same as last week.
 
 ## What is my contribution towards the team’s deliveries?
 Added form validation for the booking wizard. General work on front end functional components
@@ -80,7 +80,21 @@ JWT. Correct use of frontend to backend communication.
 Explain JWTs and their functions to other members of the team.
 
 ## What is my contribution towards the team’s use of Scrum?
-
+Same as last week.
 
 ## What is my contribution towards the team’s deliveries?
 Began working on using JWTs to authenticate staff users. 
+
+## Week 9:
+
+## What do I want to learn or understand better?
+I want to learn more about network security. HTTP protocols, JWTs, proper password and token storage, SQL injections etc.
+
+## How can I help someone else, or the entire team, to learn something new?
+Same as last week.
+
+## What is my contribution towards the team’s use of Scrum?
+Same as last week.
+
+## What is my contribution towards the team’s deliveries?
+Finished work on website security. Added some small features. Fixed general bugs and helped deploy a live version of the website.
