@@ -116,14 +116,14 @@ During the sprint I've mainly worked together with Lisa and Ida and we've worked
 ## Week 9:
 
 ### What do I want to learn or understand better?
-I still wan to learn more on how to use functions in React better and how to navigate around in React more, knowing where everything should go in order to get a wider knowledge in the program. This will hopefully be accomplished by writing more code in our application and by getting help and advice from the members of my team. 
+I want to know how to actually go live with the website and what potential risks there are when the traffic on the website will increase and various people try to use the system.
+
 
 ### How can I help someone else, or the entire team, to learn something new?
-I try to help as much as I can by bringing in my view and communicating my knowledge and advice from team members to the ones in the team who need help. I'll do my best to not lock myself down on one solution and try to bring a fresh perspective and many new suggestions to problems we face in the team. 
+Through discussions we learn each other things. This week we have discussed a lot regarding safety and storing personal information where we have researched and discussed in order to get a full understanding of what applies regarding GDPR. We have also as previous weeks researched things and given our opinions and thoughts on different matters which also is very helpful and learning.
 
 ### What is my contribution towards the team’s use of Scrum?
-I'm still active in group meetings and try my best to communicate out my ideas and understand my team mates thoughts on things. I've participated in the team reflections and retrospectives and also helped to create and assign the trello tasks and user stories and followed the ones assigned to me during the sprint. 
+Contributed in discussions, meetings and team work. We have all worked together and kept up the team spirit this last sprint.
 
 ### What is my contribution towards the team’s deliveries?
-During the sprint I've mainly worked together with Lisa and Ida and we've worked on our assigned trello tasks and made sure that they merge with the rest of the teams contributions. I've also taken part in the group submissions, team reflection, sprint retrospective etc. 
- 
+Added functions for closing and opening restaurang, which means that the staff can delete all times lots for a certain day if they decide not to open the restaurant that day. My programming group also made a check-box for GDPR reasons where the customer has to give consent to handling of data, regarding this we also researched what is necessary for being allowed to store personal data. We have also done minor fixes and planned the presentation of our booking system.
