@@ -106,3 +106,18 @@ Same as every week have I helped by making sure that the teams reflection/review
  
 ## What is my contribution towards the team’s deliveries?
 I have worked on making the staff athuricaton with JWT tokens and helped with some bugs in other code. I hope to contribute by fixing comments and more code and fixes by doing what I prommised this week.
+
+
+# Week 8
+
+## What do I want to learn or understand better?
+This week I learned more about documenting and bug searching/fixing. Last sprint so nothing new.
+ 
+## How can I help someone else, or the entire team, to learn something new?
+I helped with lerning how to fix some code bugs. Last sprint so nothing new.
+ 
+## What is my contribution towards the team’s use of Scrum?
+I did what I had too and helped plan how we shuld change our planning as this was the last sprint. Last sprint so nothing new.
+ 
+## What is my contribution towards the team’s deliveries?
+I documented, bug fixed and tried to help other groups with ideas to solve their problems as what I got to tdo during the planning was done faster than expected. Last sprint so nothing new.
