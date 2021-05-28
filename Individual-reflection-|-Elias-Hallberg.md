@@ -108,7 +108,7 @@ Same as every week have I helped by making sure that the teams reflection/review
 I have worked on making the staff athuricaton with JWT tokens and helped with some bugs in other code. I hope to contribute by fixing comments and more code and fixes by doing what I prommised this week.
 
 
-# Week 8
+# Week 9
 
 ## What do I want to learn or understand better?
 This week I learned more about documenting and bug searching/fixing. Last sprint so nothing new.
